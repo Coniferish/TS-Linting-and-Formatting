@@ -1,0 +1,13 @@
+{
+  "_comment": "There's no src/ directory in this repo, so TypeScript has nothing to compile. The error will go away as soon as a src/ folder with at least one .ts file exists.",
+  "compilerOptions": {
+    "declaration": true,
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "outDir": "lib",
+    "skipLibCheck": true,
+    "strict": true,
+    "target": "ES2022"
+  },
+  "include": ["src"]
+}
