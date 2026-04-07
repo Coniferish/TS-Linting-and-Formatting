@@ -1,5 +1,11 @@
 # An Opinionated TypeScript Linting & Formatting Stack
 
+This guide is based on [Josh Goldberg](https://github.com/JoshuaKGoldberg)'s settings for TS Linting and Formatting. I was curious about his settings after watching this video with him: https://learn.microsoft.com/en-us/shows/visual-studio-toolbox/using-eslint-and-prettier-in-visual-studio-code.
+
+---
+
+## Intro
+
 Every JavaScript/TypeScript project eventually faces the same debates: tabs or spaces? trailing commas? when should ESLint yell at you vs. Prettier? And once you've settled those, how do you make sure nobody bypasses the rules on a deadline?
 
 This post walks through a fully integrated linting and formatting stack for a modern TypeScript project — the kind where tooling enforces quality automatically so your code review can focus on logic, not style. We'll cover every file in the setup, why each setting exists, and how the pieces compose without stepping on each other.
